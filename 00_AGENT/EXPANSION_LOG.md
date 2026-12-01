@@ -5,6 +5,52 @@ window for the next monthly pass. Newest entries at the top. Maintained by the `
 
 ---
 
+## 2026-12-01 — Monthly pass #3 (mode: monthly, window: 2026-11-01 → 2026-12-01)
+**Window:** 2026-11-01 to 2026-12-01 (publication date filter). **Added: 8 records.** Library total: 38 → **46**.
+Per-domain (before → after): D1 11→15, D2 7→8, D3 10→13, D4 10→10 (no new records; all D4 candidates were reviews).
+
+### Queries per domain
+- **D1 Neurodeg/TBI/ALS/AD (PubMed):** "Alzheimer biomarker plasma longitudinal 2026[PDAT]" + "TDP-43 ALS FTLD pathology 2026[PDAT]" + "plasma tau proteomics neurodegeneration 2026[PDAT]". Triage: 8 candidates reviewed. Selected: Watanabe 2026 (Braak-stage plasma proteomics, Brain Comms, PMID 43081202, P2, verified PMC); Esteller-Gauxax 2026 (p-tau217/NfL longitudinal cross-disease, Neurology, PMID 42970748, P1, needs_full_text); Rao 2026 (NT1 ADNI cognitive decline, Neurology, PMID 42906069, P2, needs_full_text — deferred from pass #2); Zheng 2026 (TDP-43 phospho-independent MAb No. 9, JNEN, PMID 42562773, P2, verified PMC).
+- **D2 SWCNT/biosensors (PubMed + WebSearch):** "single-walled carbon nanotube SWCNT corona functionalization 2026[PDAT]" (PubMed, 0 on-domain hits) + WebSearch ("SWCNT nanosensor corona protein NIR ACS Nano Small 2026"). WebSearch found 2 candidates. Selected: Miller 2026 (SWCNT corona structural/chemical determinants, ACS Nano, PMID 43007793, P2, verified PMC). Skipped: Lee 2026 (SWCNT Schottky transistor HIV-1, electrical not optical, HIV not neuro, calf serum matrix — outside domain).
+- **D3 Transcriptomics/computational (PubMed):** "single cell spatial transcriptomics brain neurodegeneration 2026[PDAT]" + "multi-omics integration brain atlas 2026[PDAT]". Identified 3 Cell papers published Nov 12 2026 as a brain atlas cluster: Xie 2026 (human brain regulatory atlas 7-modality, Cell, PMID 43020026, P1, needs_full_text); Fu 2026 (basal ganglia astrocyte specialization, Cell, PMID 43020029, P2, needs_full_text); Wang 2026 / PIANO (multi-omics integration generative model, Cell Reports Methods, PMID 43020064, P2, needs_full_text). One hit (thyroid cancer spatial) skipped.
+- **D4 Mechanobiology (PubMed):** "mechanobiology ECM neural injury blood-brain barrier force signaling 2026[PDAT]" + broader single-topic queries. 5 candidates found; all were reviews (TBI multi-omics review, LCN2-PDK glia review, hippocampal PTE circuit review, others). **0 primary D4 studies worth ingesting in this window.**
+
+### Records ADDED (path + priority + status)
+- **D1** `02_PAPERS/2026/watanabe_2026_braak-plasma-proteomics-ad.md` — **P2, verified (PMC open access)**. PMID 43081202, DOI 10.1093/braincomms/fcag421. Brain Comms 2026. n=161 (CN=68, preclinical AD=10, MCI=40, dementia=43); Olink Explore HT ~5000 proteins; Braak-stage VBM atrophy regression; immune proteins at early Braak, synaptic proteins at late Braak; Keio University (Japan); R v4.4.3; FDR (BH); single-site cross-sectional.
+- **D1** `02_PAPERS/2026/esteller-gauxax_2026_ptau217-nfl-longitudinal-cross-disease.md` — **P1, needs_full_text (Neurology paywalled)**. PMID 42970748, DOI 10.1212/WNL.0000000000218685. Neurology 2026-11-24. n=223; 36-month longitudinal; p-tau217 and NfL across AD/aSyn+/FTD/DLB/NNCI; AD+aSyn+ shows steepest p-tau217 increase.
+- **D1** `02_PAPERS/2026/rao_2026_nt1-tau-cognitive-decline-adni.md` — **P2, needs_full_text (Neurology paywalled)**. PMID 42906069, DOI 10.1212/WNL.0000000000218564. Neurology 2026-11-24. n=755 ADNI; NT1 plasma biomarker predicts cognitive decline; Aβ-moderated; hippocampal atrophy mediation.
+- **D1** `02_PAPERS/2026/zheng_2026_tdp43-phospho-independent-mab-ftld-als.md` — **P2, verified (PMC open access)**. PMID 42562773, DOI 10.1093/jnen/nlag085, PMC PMC13589412. JNEN 2026-12-01. n=68 PFPE autopsy (3 brain banks); MAb No. 9 phospho-independent vs pSer409/410; FTLD-TDP A/B/C, ALS-TDP, LATE-NC; paired within-case IHC comparison; Holm–Bonferroni; GraphPad Prism 10.2.2 + Python SciPy/statsmodels.
+- **D2** `02_PAPERS/2026/miller_2026_swcnt-corona-structure-affinity-nir.md` — **P2, verified (PMC open access)**. PMID 43007793, DOI 10.1021/acsnano.6c15740, PMC PMC13758394. ACS Nano 2026-11-10. 25-SWCNT library (5 polymers × 5 QWDs); proteomics + NIR fluorescence; polymer/QWD orthogonal modulation; protein flexibility/solvent-exposure = dominant enrichment driver; design principles for CoPhMoRe sensors.
+- **D3** `02_PAPERS/2026/xie_2026_human-brain-regulatory-atlas-multimodal.md` — **P1, needs_full_text (Cell paywalled)**. PMID 43020026, DOI 10.1016/j.cell.2026.08.012. Cell 2026-11-12. >750,000 nuclei; 160 cell types; 18 adult brain regions; joint transcriptome + H3K27ac + H3K27me3 + ATAC + methylation + 3D genome + spatial; >500,000 candidate regulatory elements; Polycomb ultra-long-range contacts; sequence-to-function model for disease variants. NYGC/UCSD/Salk.
+- **D3** `02_PAPERS/2026/fu_2026_basal-ganglia-astrocyte-specialization.md` — **P2, needs_full_text (Cell paywalled)**. PMID 43020029, DOI 10.1016/j.cell.2026.09.041. Cell 2026-11-12. snRNA-seq + epigenomics + spatial; 3 astrocyte subgroups (striatal GM, extra-striatal GM, WM); LHX2 marks telencephalic astrocyte identity (NHP-conserved); deep learning enhancer-AAV subgroup targeting. Allen Institute/Salk.
+- **D3** `02_PAPERS/2026/wang_2026_piano-multiomics-integration-generative.md` — **P2, needs_full_text (Cell Reports Methods paywalled)**. PMID 43020064, DOI 10.1016/j.crmeth.2026.101661. Cell Reports Methods 2026-11-12. PIANO (Probabilistic Inference Autoencoder Networks for multi-Omics); scales to 100M cells; 10× faster training; cross-species and scRNA-seq↔spatial integration; AD spatially resolved gene expression. Princeton/Allen.
+
+### Candidates SKIPPED (one-line reason)
+- Kurz 2026 (D1, n=63 exploratory AD plasma, negative/null CSF-plasma correlations, P3 — insufficient for ingest)
+- Li 2026 (D1, n=52 DTI-based white matter biomarker, P3 — imaging method only, no molecular biology)
+- López-Martos 2026 (D1, anosognosia focus, non-biomarker primary outcome — outside domain scope)
+- Wang 2026 TDP-43 review (D1, review article — not primary research)
+- Lee 2026 (D2, SWCNT Schottky transistor HIV-1 electrical detection, calf serum matrix — outside NIR/corona domain)
+- TBI multi-omics review (D4, review only)
+- LCN2-PDK glia review (D4, review only)
+- Hippocampal PTE circuit review (D4, review only)
+- Thyroid cancer spatial hit (D3, off-domain cancer biology)
+
+### Notes / needs_full_text (revisit when access available)
+- needs_full_text: esteller-gauxax_2026 (Neurology; obtain for sample sizes per disease group, assay platform, statistical model, data availability).
+- needs_full_text: rao_2026 (Neurology; obtain for exact cognitive endpoints, NT1 assay platform, full mediation model, cohort subset details).
+- needs_full_text: xie_2026 (Cell; obtain for data deposition accession, integration method, variant prediction performance metrics).
+- needs_full_text: fu_2026 (Cell; obtain for astrocyte subgroup marker gene lists, AAV targeting validation details, donor n).
+- needs_full_text: wang_2026 PIANO (Cell Reports Methods; obtain for benchmarking methods, code repository, AD dataset accession).
+
+### Gaps to target next pass (2026-12-01 → 2027-01)
+- **D1:** Retrieve full text for Esteller-Gauxax 2026 (p-tau217/NfL cross-disease longitudinal) and Rao 2026 (NT1 ADNI) via institution access. Retrieve full text for Oberstein 2026 (β-synuclein, Brain) and Mu 2026 (lecanemab proteomics, Lancet Neurology) from pass #2. Continue plasma tau368 validation follow-up (Kac 2026 gap).
+- **D2:** D2 gap persists (2 consecutive monthly passes without new primary SWCNT biosensor papers in Nov-Dec 2026). Revisit medRxiv ALS SWCNT preprint for peer-reviewed publication. Check PIANO protocol for SWCNT spectral data integration.
+- **D3:** Obtain full text for Xie, Fu, and Wang (PIANO) from pass #3. Evaluate PIANO vs Garfield/scVI for pipeline use; fetch full text for Zhou 2026 Garfield (PMC13481149, deferred from pass #2).
+- **D4:** No primary D4 papers found in this window; consider expanding search to include cellular mechanobiology and organoid barrier models. Verify Bjørnholm 2026 and Trivedi 2026 data deposition.
+
+---
+
 ## 2026-11-01 — Monthly pass #2 (mode: monthly, window: 2026-07-01 → 2026-11-01)
 **Window:** 2026-07-01 to 2026-11-01 (publication date filter). **Added: 4 records.** Library total: 34 → **38**.
 Per-domain (before → after): D1 9→11, D2 7→7 (no new records), D3 9→10, D4 9→10.
