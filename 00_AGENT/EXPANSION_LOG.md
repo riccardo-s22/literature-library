@@ -5,6 +5,53 @@ window for the next monthly pass. Newest entries at the top. Maintained by the `
 
 ---
 
+## 2027-01-01 — Monthly pass #3 (mode: monthly, window: 2026-11-01 → 2027-01-01)
+**Window:** 2026-11-01 to 2027-01-01 (PubMed publication-date filter). **Added: 8 records.** Library total: 38 → **46**.
+Per-domain (before → after): D1 11→14, D2 7→10, D3 10→11, D4 10→11.
+
+### Queries per domain (PubMed, pdat 2026/11/01–2027/01/01, sorted by pub_date)
+- **D1:** "Alzheimer's disease plasma biomarker cohort" (108 hits); "TDP-43 ALS FTD biomarker OR pathology" (broad, off-target translation); "TDP-43[Title] AND (ALS OR FTD OR cryptic OR biomarker)" (26 hits); "traumatic brain injury blast tau neurodegeneration" (0 hits); "traumatic brain injury[Title] AND (tau OR microglia OR transcriptom* OR blast)" (68 hits).
+- **D2:** "single-walled carbon nanotube fluorescence sensor" (7 hits; first on-domain peer-reviewed yield since Jan 2026). WebSearch not used (PubMed yield sufficient; bioRxiv/medRxiv hosts blocked in this environment).
+- **D3:** "spatial transcriptomics single-cell integration method benchmark" (9 hits; most off-domain).
+- **D4:** "mechanobiology extracellular matrix stiffness astrocyte OR microglia OR neuron" (8129, too broad); "blood-brain barrier mechanical injury force" (1); "blood-brain barrier[Title] AND (shear OR stiffness OR mechanical OR injury OR organoid)" (69); "(mechanotransduction OR Piezo1 OR confinement OR stiffness) AND (brain OR neural OR glia OR astrocyte)" (395). Titles of ~75 hits screened; most pharmacological/off-domain.
+- Environment notes: NCBI eutils blocked by proxy; only PubMed MCP tools used. PubMed pub_date for some records is a future issue date (2027); e-pub dates were not retrievable.
+
+### Records ADDED (path + priority + status)
+- **D1** `02_PAPERS/2026/vanzuiden_2026_tdp43-gof-missplicing-app-ad-als-ftd.md` — **P1, needs_full_text (Nature; abstract only)**. PMID 43199574, DOI 10.1038/s41586-026-11394-7. 2026-12-16. TDP-43 gain-of-function/splicing-factor sequestration; APP isoforms; challenges LOF-only framing (tension with irwin_2024 preserved).
+- **D1** `02_PAPERS/2026/kanagawa_2026_tdp43-splicing-score-als-spinal-cord.md` — P2, needs_full_text (abstract only). PMID 43166555, DOI 10.1016/j.nbd.2026.107703. 2026-12-10. Composite TDP-43 LOF splicing score in ALS spinal cord.
+- **D1** `02_PAPERS/2026/schindler_2026_precivityad2-blood-test-amyloid-validation.md` — P2, partial (PMC main text inspected; supplement not). PMID 43245225, DOI 10.1001/jamaneurol.2026.4884, PMC13918298. 2026-12-28. n=2950 primary + n=395 replication; PPV 94.3% / NPV 92.0%.
+- **D2** `02_PAPERS/2026/miller_2026_swcnt-protein-corona-structure-affinity-plasma.md` — **P1, partial (PMC full text inspected; SI not)**. PMID 43007793, DOI 10.1021/acsnano.6c15740, PMC13758394. 2026-11-10. 25-construct SWCNT library; corona proteomics vs fluorescence partly decoupled.
+- **D2** `02_PAPERS/2026/pinals_2026_swcnt-corona-selectivity-coating-chirality.md` — P2, needs_full_text (abstract only). PMID 43124282, DOI 10.1021/acsnano.6c13049. 2026-12-08.
+- **D2** `02_PAPERS/2026/porter_2026_swcnt-protein-complex-h2o2-response-modulation.md` — P2, needs_full_text (abstract only). PMID 43046660, DOI 10.1021/acssensors.6c02824. 2026-12-25. Protein adsorption inverts/attenuates sensor response (interference/negative evidence).
+- **D3** `02_PAPERS/2026/wu_2026_prime-atlas-scale-sc-spatial-integration.md` — P2, partial (PMC full text keyword-sliced; SI not). PMID 43218273, DOI 10.1002/advs.79097, PMC13889693. 2026-12-20. Code: github.com/wan-mlab/PRIME. Resolves the PRIME item deferred in deepen pass #3 (preprint-to-paper identity not verified).
+- **D4** `02_PAPERS/2027/tang_2027_micropatterned-hydrogel-brain-organoid-yap1.md` — P3, needs_full_text (abstract only). PMID 43025250, DOI 10.1016/j.biomaterials.2026.124758. Filed under 2027 per PubMed issue year (online date unknown).
+
+### Candidates SKIPPED (one-line reason)
+- PMID 43139831 (Gao 2026, Nat Neurosci, TDP-43–translation interaction mouse model) — viable P2 D1 mechanism paper; deferred, 3 D1 records sufficient this pass.
+- PMID 43235016 (Nature News & Views on TDP-43) — commentary; PMIDs 43132196, 42892517, 43199302 (TDP-43 reviews) — reviews, orient-only.
+- PMID 43219154 (TDP-43 yeast STI1) and 43257381 (JoVE TDP-43 NMJ organoid protocol) — yeast model / video protocol, lower decision relevance; JoVE protocol may merit a later look.
+- PMID 43161255 (ARPP21 ALS variant, 2 patients) — case-level, low priority.
+- PMIDs 43145980 (Yoon 2026, SWCNT photonic nose, Adv Mater) — gas/odor sensing, not biofluid; 43068896 (single-cell aging nanosensor index, Adv Sci) — cell-therapy context, off biofluid axis, reconsider; 43062353 (SWCNT corona intracellular fate) — cell-uptake focus; 43029859 (CNT biosensor review, Sensors) — review, orient-only.
+- PMIDs 43245859, 43197978, 43110821, 43260951, 43255791, 43258331 (AD plasma biomarker studies) — lower marginal value vs Schindler; 43197978 (Neurology, MS plasma biomarkers vs neuropathology) is a strong deferred candidate (issue date Feb 2027).
+- PMID 42849771 (hippocampal microglia scRNA atlas in TBI, Brain Res) — re-analysis of public scRNA-seq; P2/P3 candidate deferred; PMIDs 43078335, 43067480 (TBI tau/STAU1, multimodal imaging) — not evaluated in depth.
+- TBI pharmacology/therapeutic papers (43263371, 43250352, 43063935, 43062000, 42982400, 43057416) and reviews (43115063, 43255809, 42849602) — pharmacological/review.
+- PMID 43257819 (SPIC, PLoS Comput Biol) — scRNA→spatial reconstruction, no neural focus; PMID 42995872 (BiNVaST) — bioRxiv preprint; remaining D3 hits cancer/plant/cardiovascular review — off-domain.
+- PMID 42679748 (Piezo1/2 in neurological disorders, Curr Opin Pharmacol) — review, orient-only.
+- D4 BBB hits (43104993, 43181129, 42977242, 43262589, others) — ICH/burn/arsenic/radiation/pharmacology, off mechanobiology axis; 42741836 (noninvasive BBB imaging in aging cohorts) — imaging, not force/injury; 42972467 (MR elastography) — imaging method, off-domain.
+
+### Notes / needs_full_text (revisit when access available)
+- needs_full_text: vanzuiden_2026 (Nature; P1 — obtain cohorts, splicing pipeline, data accessions), kanagawa_2026, pinals_2026, porter_2026, tang_2027.
+- partial: schindler_2026 (supplement/COI/data-sharing not retrieved), miller_2026 (SI and proteomics deposition not retrieved), wu_2026 (SI; abstract vs text hematopoiesis dataset descriptions differ — unresolved).
+- Carry-over from pass #2 still open: oberstein_2026, mu_2026, zhou_2026 full text.
+
+### Gaps to target next pass (2027-01-01 → next monthly)
+- **D1:** Full text for vanzuiden_2026; Gao 2026 (Nat Neurosci TDP-43 translation); Neurology MS plasma biomarkers vs neuropathology (PMID 43197978) once in window; a mammalian calibrated blast/shock-tube primary remains absent (PubMed blast query returned 0).
+- **D2:** Follow the new corona-proteomics thread (donor-level or disease-cohort plasma/CSF SWCNT studies; drift/batch robustness); check ACS Nano/ACS Sensors/Adv Mater for biofluid-ML SWCNT studies.
+- **D3:** Cross-cohort harmonization benchmark that is independent of the method authors; brain-specific sc+ST integration validation.
+- **D4:** Still thin — target confinement/migration linked to neural/glial injury, barrier (BBB/blood-nerve) models under mechanical load, and ECM-stiffness-dependent glial state with quantitative calibration.
+
+---
+
 ## 2026-11-01 — Monthly pass #2 (mode: monthly, window: 2026-07-01 → 2026-11-01)
 **Window:** 2026-07-01 to 2026-11-01 (publication date filter). **Added: 4 records.** Library total: 34 → **38**.
 Per-domain (before → after): D1 9→11, D2 7→7 (no new records), D3 9→10, D4 9→10.
